@@ -169,7 +169,7 @@
             "dialog": {
                 "title": "Wybierz folder"
             },
-            "homeFolder": "Start"
+            "homeFolder": "Ekran główny"
         },
         "export": {
             "title": "Eksport czatu",
